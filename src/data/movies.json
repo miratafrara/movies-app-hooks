@@ -1,0 +1,46 @@
+[
+  {
+    "title": "Inception",
+    "description": "Un expert en extraction infiltre les rêves pour voler des secrets.",
+    "posterURL": "https://via.placeholder.com/300x450?text=Inception",
+    "rating": 5
+  },
+  {
+    "title": "Interstellar",
+    "description": "Un voyage spatial pour sauver l'humanité.",
+    "posterURL": "https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.themoviedb.org%2Fmovie%2F157336-interstellar%2Fimages%2Fposters&ved=0CBYQjRxqFwoTCND9lJiItJIDFQAAAAAdAAAAABAH&opi=89978449",
+    "rating": 4
+  },
+ 
+  {
+    "title": "Parasite",
+    "description": "Une famille pauvre s'infiltre dans la vie d'une famille riche.",
+    "posterURL": "https://via.placeholder.com/300x450?text=Parasite",
+    "rating": 5
+  },
+  {
+    "title": "Forrest Gump",
+    "description": "La vie extraordinaire d'un homme au cœur pur.",
+    "posterURL": "https://via.placeholder.com/300x450?text=Forrest+Gump",
+    "rating": 4
+  },
+  {
+    "title": "Gladiator",
+    "description": "Un général romain trahi cherche vengeance.",
+    "posterURL": "https://via.placeholder.com/300x450?text=Gladiator",
+    "rating": 4
+  },
+  {
+    "title": "Joker",
+    "description": "La descente aux enfers d’un homme rejeté par la société.",
+    "posterURL": "https://via.placeholder.com/300x450?text=Joker",
+    "rating": 4
+  },
+  {
+    "title": "The Matrix",
+    "description": "Un hacker découvre la véritable nature de la réalité.",
+    "posterURL": "https://via.placeholder.com/300x450?text=The+Matrix",
+    "rating": 5
+  }
+]
+
